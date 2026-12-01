@@ -119,7 +119,7 @@
             <dd>Backend developer at Yoma Bank, on gRPC and Kafka services</dd>
           </div>
           <div data-reveal style="--d:.08s">
-            <dt><span data-count="4">4</span> live apps</dt>
+            <dt><span data-count="6">6</span> live apps</dt>
             <dd>Java and React projects, built and deployed</dd>
           </div>
           <div data-reveal style="--d:.16s">
@@ -291,6 +291,126 @@
               </dl>
             </div>
             <p class="case-note">Hosted on Render's free tier, so the first load can take about 30 seconds.</p>
+          </div>
+        </article>
+
+        <!-- MeetShare -->
+        <article class="case" data-reveal-group>
+          <div class="shot collage collage-3">
+            <button class="collage-item collage-win collage-wide" type="button" data-full="assets/img/meetshare-share.webp"
+              data-alt="MeetShare meeting with a shared code screen" aria-label="View the screen-share view full size">
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
+              <img src="assets/img/meetshare-share.webp"
+                alt="MeetShare meeting: a friend shares a code editor in HD while everyone's video tiles run down the side"
+                width="1600" height="1000" loading="lazy">
+            </button>
+            <button class="collage-item collage-win" type="button" data-full="assets/img/meetshare.webp"
+              data-alt="MeetShare join page" aria-label="View the join page full size">
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
+              <img src="assets/img/meetshare.webp" alt="MeetShare join page with a name field and a China / weak network mode switch"
+                width="1600" height="1000" loading="lazy">
+            </button>
+            <button class="collage-item collage-win" type="button" data-full="assets/img/meetshare-grid.webp"
+              data-alt="MeetShare video grid" aria-label="View the video grid full size">
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
+              <img src="assets/img/meetshare-grid.webp" alt="MeetShare grid of five participants with a host badge and the control bar"
+                width="1600" height="1000" loading="lazy">
+            </button>
+          </div>
+
+          <div class="case-body">
+            <p class="case-kind">Full-stack web app · video meetings</p>
+            <h3>MeetShare</h3>
+            <p class="case-sum">A private video-meeting app for friends, built for sharing a screen in HD. Start a
+              meeting, send the link, and everyone joins from the browser with no account.</p>
+            <ul class="case-points">
+              <li>HD screen share up to 1440p, with modes for video, games and code</li>
+              <li>End-to-end encrypted: the key lives only in the invite link, never on the server</li>
+              <li>Host controls to mute, remove, lock the meeting or set a password</li>
+              <li>Chat, reactions, raised hands, and a QR code to move a call to another device</li>
+              <li>Falls back to a relay on port 443 when a network blocks calls</li>
+            </ul>
+
+            <div class="layers" role="table" aria-label="How MeetShare is built">
+              <div class="layer l1" role="row"><span role="rowheader">Browser</span><span role="cell">React 19, Vite,
+                  LiveKit client, installable app</span></div>
+              <div class="layer l2" role="row"><span role="rowheader">API</span><span role="cell">Java 21, Spring Boot,
+                  join tokens, host actions, rate limiting</span></div>
+              <div class="layer l3" role="row"><span role="rowheader">Media</span><span role="cell">LiveKit Cloud (WebRTC
+                  SFU)</span></div>
+              <div class="layer l4" role="row"><span role="rowheader">Ship</span><span role="cell">Docker on
+                  Render</span></div>
+            </div>
+
+            <div class="case-links">
+              <a href="https://meetshare-l7yz.onrender.com/" target="_blank" rel="noopener">Visit site</a>
+              <a href="https://github.com/arkarmyintmyat71/meetshare" target="_blank" rel="noopener">Read the code</a>
+            </div>
+            <p class="case-note">Hosted on Render's free tier, so the first load can take about 30 seconds.</p>
+          </div>
+        </article>
+
+        <!-- Food pre-order -->
+        <article class="case case-flip" data-reveal-group>
+          <div class="shot collage collage-phones" id="fpShots">
+            <button class="collage-item collage-phone" type="button" data-full="assets/img/foodpreorder-login.webp"
+              data-alt="Campus Eats login screen" aria-label="View the login screen full size">
+              <img src="assets/img/foodpreorder-login.webp"
+                alt="Campus Eats login screen with the tagline Order ahead. Skip the queue." width="480" height="800"
+                loading="lazy">
+            </button>
+          </div>
+
+          <div class="case-body">
+            <p class="case-kind">Mobile app and API · campus food ordering</p>
+            <h3>Campus Eats</h3>
+            <p class="case-sum">A food pre-order app for a university canteen. Students order from campus shops ahead
+              of time and pick up their food without queuing; shop owners run their menu and orders from the same app.</p>
+            <ul class="case-points">
+              <li>Two roles: students browse shops, search the menu and order with a pickup time</li>
+              <li>Shop owners add and edit menu items and see today's orders, revenue and pending count</li>
+              <li>Orders move from pending to cooking, ready and completed, and students track them live</li>
+              <li>REST API with 20 endpoints for users, shops, menus and orders</li>
+            </ul>
+
+            <div class="layers" role="table" aria-label="How Campus Eats is built">
+              <div class="layer l1" role="row"><span role="rowheader">App</span><span role="cell">Flutter (web,
+                  Android, iOS)</span></div>
+              <div class="layer l2" role="row"><span role="rowheader">API</span><span role="cell">Node.js,
+                  Express</span></div>
+              <div class="layer l3" role="row"><span role="rowheader">Data</span><span role="cell">MySQL</span></div>
+              <div class="layer l4" role="row"><span role="rowheader">Ship</span><span role="cell">Vercel (app and
+                  API)</span></div>
+            </div>
+
+            <div class="case-links">
+              <a href="https://foodpreorder.vercel.app/" target="_blank" rel="noopener">Visit site</a>
+              <a href="https://github.com/arkarmyintmyat71/food_preorder" target="_blank" rel="noopener">App code</a>
+              <a href="https://github.com/arkarmyintmyat71/food-preorder-api" target="_blank" rel="noopener">API
+                code</a>
+            </div>
+
+            <div class="demo" aria-labelledby="demo-fp-title">
+              <p class="demo-title" id="demo-fp-title">Try it yourself</p>
+              <p class="demo-intro">Sign in at <a href="https://foodpreorder.vercel.app/" target="_blank"
+                  rel="noopener">foodpreorder.vercel.app</a> with a demo account.</p>
+              <dl class="demo-grid">
+                <div class="demo-acc">
+                  <dt>Student</dt>
+                  <dd><span class="demo-label">Email</span><code>student@demo.com</code><button class="copy"
+                      type="button" data-copy="student@demo.com" aria-label="Copy student email">Copy</button></dd>
+                  <dd><span class="demo-label">Password</span><code>123456</code><button class="copy" type="button"
+                      data-copy="123456" aria-label="Copy student password">Copy</button></dd>
+                </div>
+                <div class="demo-acc">
+                  <dt>Shop owner</dt>
+                  <dd><span class="demo-label">Email</span><code>noodle@demo.com</code><button class="copy"
+                      type="button" data-copy="noodle@demo.com" aria-label="Copy shop email">Copy</button></dd>
+                  <dd><span class="demo-label">Password</span><code>123456</code><button class="copy" type="button"
+                      data-copy="123456" aria-label="Copy shop password">Copy</button></dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </article>
 

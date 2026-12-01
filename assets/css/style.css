@@ -2042,3 +2042,22 @@ html[data-theme="light"] body {
 .collage-3 .collage-wide {
   grid-column: 1 / -1;
 }
+
+/* phone screenshots side by side (Campus Eats) */
+.shot.collage-phones {
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  grid-template-rows: auto;
+  max-width: 560px;
+  justify-self: center;
+  width: 100%;
+}
+.collage-phones .collage-phone {
+  grid-row: auto;
+  aspect-ratio: 480 / 800;
+  max-width: 260px;
+  justify-self: center;
+  border-radius: 22px;
+  border: 6px solid #1b1b1f;
+  background: #1b1b1f;
+}
+.collage-phones .collage-phone img { clip-path: none; transform: none; border-radius: 16px; }
