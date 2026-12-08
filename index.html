@@ -297,17 +297,18 @@
         <!-- MeetShare -->
         <article class="case" data-reveal-group>
           <div class="shot collage collage-3">
-            <button class="collage-item collage-win collage-wide" type="button" data-full="assets/img/meetshare-share.webp"
+            <button class="collage-item collage-win collage-wide" type="button" data-full="assets/img/meetshare-chat.webp"
+              data-alt="MeetShare chat between Aung and Mei" aria-label="View the chat screen full size">
+              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
+              <img src="assets/img/meetshare-chat.webp"
+                alt="MeetShare chat: a list of friends on the left and a conversation with Mei, including a video call record"
+                width="1600" height="1000" loading="lazy">
+            </button>
+            <button class="collage-item collage-win" type="button" data-full="assets/img/meetshare-share.webp"
               data-alt="MeetShare meeting with a shared code screen" aria-label="View the screen-share view full size">
               <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
               <img src="assets/img/meetshare-share.webp"
-                alt="MeetShare meeting: a friend shares a code editor in HD while everyone's video tiles run down the side"
-                width="1600" height="1000" loading="lazy">
-            </button>
-            <button class="collage-item collage-win" type="button" data-full="assets/img/meetshare.webp"
-              data-alt="MeetShare join page" aria-label="View the join page full size">
-              <span class="chrome" aria-hidden="true"><i></i><i></i><i></i><b>meetshare-l7yz.onrender.com</b></span>
-              <img src="assets/img/meetshare.webp" alt="MeetShare join page with a name field and a China / weak network mode switch"
+                alt="MeetShare meeting: a friend shares a code editor in HD while video tiles run down the side"
                 width="1600" height="1000" loading="lazy">
             </button>
             <button class="collage-item collage-win" type="button" data-full="assets/img/meetshare-grid.webp"
@@ -319,27 +320,28 @@
           </div>
 
           <div class="case-body">
-            <p class="case-kind">Full-stack web app · video meetings</p>
+            <p class="case-kind">Full-stack app · chat and video calls</p>
             <h3>MeetShare</h3>
-            <p class="case-sum">A private video-meeting app for friends, built for sharing a screen in HD. Start a
-              meeting, send the link, and everyone joins from the browser with no account.</p>
+            <p class="case-sum">A messenger and video-call app for friends. Sign in with an email code, add friends,
+              chat, and call them so their phone or computer rings. Group meetings with HD screen share work without an
+              account.</p>
             <ul class="case-points">
-              <li>HD screen share up to 1440p, with modes for video, games and code</li>
-              <li>End-to-end encrypted: the key lives only in the invite link, never on the server</li>
-              <li>Host controls to mute, remove, lock the meeting or set a password</li>
-              <li>Chat, reactions, raised hands, and a QR code to move a call to another device</li>
-              <li>Falls back to a relay on port 443 when a network blocks calls</li>
+              <li>Chat with stickers, photos, files, read receipts and typing indicators</li>
+              <li>Voice and video calls that ring on Android, Windows, Mac and in the browser</li>
+              <li>HD screen share up to 1440p, end-to-end encrypted meetings and host controls</li>
+              <li>Passwordless sign-in with one-time email codes; stored messages are encrypted</li>
+              <li>Android, Windows and Mac apps built automatically with GitHub Actions</li>
             </ul>
 
             <div class="layers" role="table" aria-label="How MeetShare is built">
-              <div class="layer l1" role="row"><span role="rowheader">Browser</span><span role="cell">React 19, Vite,
-                  LiveKit client, installable app</span></div>
+              <div class="layer l1" role="row"><span role="rowheader">Apps</span><span role="cell">React 19, Vite,
+                  LiveKit client; Android (Capacitor), Windows and Mac (Electron)</span></div>
               <div class="layer l2" role="row"><span role="rowheader">API</span><span role="cell">Java 21, Spring Boot,
-                  join tokens, host actions, rate limiting</span></div>
-              <div class="layer l3" role="row"><span role="rowheader">Media</span><span role="cell">LiveKit Cloud (WebRTC
-                  SFU)</span></div>
-              <div class="layer l4" role="row"><span role="rowheader">Ship</span><span role="cell">Docker on
-                  Render</span></div>
+                  live events (SSE), Web Push and Firebase notifications</span></div>
+              <div class="layer l3" role="row"><span role="rowheader">Data</span><span role="cell">PostgreSQL (Neon),
+                  LiveKit Cloud for media</span></div>
+              <div class="layer l4" role="row"><span role="rowheader">Ship</span><span role="cell">Docker on Render,
+                  GitHub Actions</span></div>
             </div>
 
             <div class="case-links">
